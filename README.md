@@ -1,5 +1,8 @@
-# Github PR review agent
-## Demo
+# AI Powered GitHub PR Review Agent
+
+A deployed full stack tool that analyses git diffs, detects potential risks, and generates structured code review insights using AI with safe fallback handling.
+
+## Live Demo
 
 Frontend: https://github-pr-review-agent-six.vercel.app
 Backend API: https://github-pr-review-agent-h5zw.onrender.com/docs
@@ -10,17 +13,12 @@ Example workflow:
 2. Click "Review PR"
 3. Get structured analysis with risks and suggestions
 
----
-
-
-A full-stack AI-powered tool that reviews pull request diffs and provides structured feedback including risk analysis, test suggestions and summary insights.
-
 ## Features
 
 * Parse Git diffs and extract changed files
 * Detect potential risks (debug code, secrets, unsafe patterns)
 * Suggest relevant test cases
-* AI-generated summary with fallback if unavailable
+* AI generated summary with fallback support
 * Copy diff and results
 * Clean React frontend UI
 
@@ -32,14 +30,11 @@ A full-stack AI-powered tool that reviews pull request diffs and provides struct
 
 ## How It Works
 
-1. Paste a Git diff into the UI
-2. Click "Review PR"
-3. The system:
-
-   * Extracts files
-   * Detects risks
-   * Suggests tests
-   * Generates a summary
+1. User pastes a git diff into the frontend
+2. React sends the diff to the FastAPI backend
+3. Backend analyses changes and detects risks
+4. AI generates a structured review (with fallback if unavailable)
+5. Results are displayed in a clean UI
 
 ## Example
 
@@ -54,30 +49,29 @@ diff --git a/login.py b/login.py
 Output:
 
 * Risk: Debug statement, hardcoded password
-* Test suggestions: Authentication + edge cases
+* Test suggestions: Authentication and edge cases
 * Summary explaining impact
-
-## Future Improvements
-
-* GitHub PR integration
-* Better AI structured outputs
-* UI enhancements
-* Authentication
 
 ## Why This Project
 
 This project demonstrates:
 
-* Full-stack development (React + FastAPI)
-* API design and integration
-* AI-powered feature with fallback handling
-* Clean UI/UX 
-* code review automation
+* Full stack development with React, TypeScript, and FastAPI
+* API design and frontend backend integration
+* AI feature design with graceful fallback handling
+* Practical developer tooling for pull request analysis
+* Deployment of a live web application using Vercel and Render
 
-It reflects production style thinking, not just a demo.
+It reflects production style engineering rather than a simple demo project.
+
+## Future Improvements
+
+* GitHub PR link integration
+* Enhanced AI structured outputs
+* UI and UX improvements
+* Authentication and user features
 
 
 ## Author
 
 Peter Chithambo
-
