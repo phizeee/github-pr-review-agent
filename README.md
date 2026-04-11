@@ -1,6 +1,6 @@
 # AI Powered PR Review Agent
 
-A deployed full stack tool that analyses git diffs, detects potential risks, and generates structured code review insights using AI with safe fallback handling.
+A deployed full stack tool that analyses git diffs, detects potential risks and generates structured code review insights using AI with safe fallback handling.
 
 ## Live Demo
 
