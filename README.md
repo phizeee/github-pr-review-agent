@@ -1,8 +1,8 @@
 # Github PR review agent
 ## Demo
 
-Frontend: http://localhost:3000
-Backend API: http://127.0.0.1:8000/docs
+Frontend: https://github-pr-review-agent-six.vercel.app
+Backend API: https://github-pr-review-agent-h5zw.onrender.com/docs
 
 Example workflow:
 
