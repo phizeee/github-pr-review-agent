@@ -7,8 +7,6 @@ from app.models.schemas import ReviewRequest, ReviewResponse, AgentStep
 
 router = APIRouter()
 
-client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
-
 
 def extract_files(diff_text: str):
     matches = re.findall(r"diff --git a/(.*?) b/", diff_text)
@@ -89,6 +87,8 @@ def ai_review(diff_text: str, files_changed: list[str], risks: list[str], test_s
         return build_fallback_summary(files_changed, risks, test_suggestions), False
 
     try:
+        client = OpenAI(api_key=api_key)
+
         response = client.chat.completions.create(
             model="gpt-4o-mini",
             messages=[
