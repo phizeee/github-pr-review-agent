@@ -62,14 +62,7 @@ This project demonstrates:
 * Practical developer tooling for pull request analysis
 * Deployment of a live web application using Vercel and Render
 
-It reflects production style engineering rather than a simple demo project.
-
-## Future Improvements
-
-* GitHub PR link integration
-* Enhanced AI structured outputs
-* UI and UX improvements
-* Authentication and user features
+It reflects production style.
 
 
 ## Author
