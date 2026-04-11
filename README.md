@@ -1,4 +1,17 @@
 # Github PR review agent
+## Demo
+
+Frontend: http://localhost:3000
+Backend API: http://127.0.0.1:8000/docs
+
+Example workflow:
+
+1. Paste a git diff
+2. Click "Review PR"
+3. Get structured analysis with risks and suggestions
+
+---
+
 
 A full-stack AI-powered tool that reviews pull request diffs and provides structured feedback including risk analysis, test suggestions and summary insights.
 
@@ -50,6 +63,19 @@ Output:
 * Better AI structured outputs
 * UI enhancements
 * Authentication
+
+## Why This Project
+
+This project demonstrates:
+
+* Full-stack development (React + FastAPI)
+* API design and integration
+* AI-powered feature with fallback handling
+* Clean UI/UX 
+* code review automation
+
+It reflects production style thinking, not just a demo.
+
 
 ## Author
 
