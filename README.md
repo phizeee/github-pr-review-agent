@@ -1,4 +1,4 @@
-# GitHub PR Review Agent
+# Github PR review agent
 
 A full-stack AI-powered tool that reviews pull request diffs and provides structured feedback including risk analysis, test suggestions and summary insights.
 
